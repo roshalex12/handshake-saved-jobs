@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Saved jobs · Handshake prototype</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<aside>
+<div class="brand"><span>H</span>Handshake</div>
+<div id="nav" aria-label="Handshake navigation preview"></div>
+<div class="student"><b>JL</b>Jordan Lane</div>
+</aside>
+<main>
+<header><strong>Jobs <span>›</span> My jobs</strong><small>Prototype with made-up data</small></header>
+<div class="page">
+<div class="heading"><h1>My jobs</h1><button id="reset">Reset demo</button></div>
+<div id="tabs"></div>
+<section id="budget">
+<svg class="art" viewBox="0 0 136 116" fill="none" stroke="#172419" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M8 54h22M17 43h15M17 78h11M10 67h9"/>
+<g transform="rotate(14 68 62)">
+<rect x="63" y="9" width="10" height="16" fill="white"/><rect x="56" y="5" width="24" height="9" rx="3" fill="#202820"/>
+<path d="M91 32l10-10 7 7-10 11" fill="#fff"/>
+<circle cx="65" cy="66" r="40" fill="#172419"/><circle cx="68" cy="62" r="40" fill="#bcfa49"/><circle cx="68" cy="62" r="32" fill="white"/>
+<path d="M68 31v5m31 26h-5M68 93v-5M37 62h5M68 44v18l15-12"/>
+<circle cx="68" cy="62" r="3" fill="#172419"/></g>
+<path fill="#fff" d="M26 10q1 11 10 12-9 1-10 12-1-11-10-12 9-1 10-12zM116 69q1 14 13 16-12 1-13 15-2-14-13-15 11-2 13-16z" stroke-width="2"/>
+</svg>
+<div><h2>How much time do you have?</h2><p>Find applications you can finish in one sitting.</p></div>
+<div id="times"></div>
+</section>
+<div class="layout">
+<section><div class="toolbar"><b id="count" aria-live="polite"></b><select id="sort" aria-label="Sort jobs"><option>Deadline first</option><option>Quickest first</option><option>Highest pay</option></select></div><div id="list"></div></section>
+<section id="detail" aria-label="Application details"></section>
+</div>
+</div>
+</main>
+<dialog><h2 id="question"></h2><p id="explain"></p><form method="dialog"><button>Cancel</button><button class="primary" value="yes" id="yes"></button></form></dialog>
+<div id="notice" role="status"></div>
+</body>
+</html>
